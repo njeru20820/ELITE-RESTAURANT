@@ -24,19 +24,26 @@
         <p>Planning to dine with us?<br>Reserve your table with us in advance and let us make your visit memorable.</p>
     </section>
     <section id="reservation-form">
+        <h2>Reservation Form</h2>
         <form>
-            <label for="name">Full Name:</label>
-            <input type="text" id="name"name="name" required><br>
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required><br>
-            <label for="phone">Phone Number:</label>
-            <input type="tel" id="phone" name="phone" required><br>
-            <label for="date">Reservation Date:</label>
-            <input type="date" id="date" name="date" required><br>
-            <label for="time">ReservationTime:</label>
-            <input type="time" id="time" name="time" required><br>
-            <label for="guests">Number of Guests:</label>
-            <input type="number" id="guests" name="guests" min="1" max="10" required><br>
+            <fieldset>
+                <legend>Personal Information</legend>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name"name="name" required><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" autocomplete="email" required><br>
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" required><br>
+            </fieldset>
+            <fieldset>
+                <legend>Reservation Details</legend>
+                <label for="date">Reservation Date:</label>
+                <input type="date" id="date" name="date" required><br>
+                <label for="time">Reservation Time:</label>
+                <input type="time" id="time" name="time" min="07:00" max="22:00" required><br>
+                <label for="guests">Number of Guests:</label>
+                <input type="number" id="guests" name="guests" min="1" max="10" required><br>
+            </fieldset>
             <label for="requests">Special Requests:</label>
             <textarea id="requests" name="requests" rows="5" cols="30"></textarea><br>
             <button type="submit">Book Now</button>
