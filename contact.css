@@ -62,3 +62,143 @@ nav[aria-label="Main Navigation"] {
 .nav-button:focus-visible {
     background-color: #405b48;
 }
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    padding: 50px 8%;
+    background-color: #ffffff;
+    align-items: start;
+}
+
+#contact-information {
+    text-align: left;
+    padding: 0;
+}
+
+#contact-information h2,
+#enquiry h2,
+#opening-hours h2 {
+    color: #4b3024;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.contact-subtitle {
+    color: #666;
+}
+
+.contact-item {
+    padding: 12px 0;
+    background: none;
+    box-shadow: none;
+    width: auto;
+}
+
+.contact-item h3 {
+    color: #8b4513;
+    margin-bottom: 8px;
+}
+
+.contact-item p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.contact-item a,
+footer a {
+    color: inherit;
+}
+
+#enquiry {
+    padding: 24px;
+    border: 1px solid #d9d0c2;
+    border-radius: 8px;
+    background-color: #fffdf8;
+    box-shadow: 0 4px 12px rgba(41, 42, 37, 0.08);
+}
+
+#enquiry form {
+    display: grid;
+    gap: 8px;
+}
+
+#enquiry label {
+    color: #4b3024;
+    font-weight: bold;
+}
+
+#enquiry input,
+#enquiry textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font: inherit;
+}
+
+#enquiry textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+#enquiry button {
+    justify-self: start;
+    padding: 10px 18px;
+    border: 0;
+    border-radius: 4px;
+    background-color: #263b2e;
+    color: #ffffff;
+    font: inherit;
+    cursor: pointer;
+}
+
+#enquiry button:hover,
+#enquiry button:focus-visible {
+    background-color: #405b48;
+}
+
+#opening-hours {
+    grid-column: 1 / -1;
+    border-top: 1px solid #ddd;
+    text-align: center;
+}
+
+footer {
+    padding: 24px 16px;
+    background-color: #263b2e;
+    color: #ffffff;
+    text-align: center;
+}
+
+footer h3,
+footer p {
+    margin: 4px 0;
+}
+
+@media (max-width: 700px) {
+    .top-bar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .brand-copy {
+        text-align: center;
+    }
+
+    .top-bar h1 {
+        font-size: 32px;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding: 32px 20px;
+    }
+
+    #opening-hours {
+        grid-column: auto;
+    }
+}
+
