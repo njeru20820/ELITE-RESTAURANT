@@ -15,14 +15,14 @@ body {
     align-items: center;
     justify-content: center;
     gap: 16px;
-    padding: 24px 16px;
+    padding: 20px 16px;
     background-color: #263b2e;
     color: #ffffff;
 }
 
 .brand-logo {
-    width: 170px;
-    max-width: 32vw;
+    width: 120px;
+    max-width: 28vw;
     height: auto;
     border-radius: 4px;
 }
@@ -33,13 +33,12 @@ body {
 
 .top-bar h1 {
     margin: 0;
-    font-size: 40px;
+    font-size: 2rem;
 }
 
 .tagline {
     margin: 0.25rem 0 0;
     color: #e8c98a;
-    font-size: 1.15rem;
 }
 
 nav[aria-label="Main Navigation"] {
@@ -47,27 +46,194 @@ nav[aria-label="Main Navigation"] {
     justify-content: center;
     flex-wrap: wrap;
     gap: 8px;
-    padding: 12px 16px;
+    padding: 10px 16px;
     background-color: #1b2b21;
 }
 
 .nav-button {
-    padding: 8px 16px;
-    border-radius: 0.35rem;
+    padding: 7px 14px;
+    border-radius: 4px;
     color: #ffffff;
     text-decoration: none;
 }
 
 .nav-button:hover,
-.nav-button:focus-visible {
+.nav-button:focus-visible,
+.nav-button[aria-current="page"] {
     background-color: #405b48;
 }
 
-form {
-    width: 90%
-    max-width: 750px;
-    margin: 25px auto;
-    padding: 30px;
-    background-color: #f8f5ef;
-    
+main {
+    width: min(100% - 32px, 720px);
+    margin: 32px auto;
+}
+
+.reservation-intro {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.reservation-kicker {
+    margin: 0 0 0.4rem;
+    color: #8a4829;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.reservation-intro h2,
+.reservation-card h2,
+.opening-hours h2 {
+    margin: 0 0 8px;
+    color: #263b2e;
+}
+
+.reservation-intro p,
+.opening-hours p {
+    margin: 0;
+}
+
+.reservation-card {
+    padding: 24px;
+    border-radius: 8px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px #00000014;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 18px 0;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.field-wide {
+    grid-column: 1 / -1;
+}
+
+.field label {
+    font-weight: 600;
+}
+
+.field label span {
+    color: #65675f;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+.field input,
+.field textarea {
+    width: 100%;
+    min-height: 42px;
+    padding: 9px 10px;
+    border: 1px solid #c8c9c2;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #292a25;
+    font: inherit;
+}
+
+.field textarea {
+    resize: vertical;
+}
+
+.field input:focus,
+.field textarea:focus {
+    border-color: #263b2e;
+    outline: 2px solid #263b2e33;
+}
+
+.reservation-card button {
+    padding: 10px 18px;
+    border: 0;
+    border-radius: 4px;
+    background-color: #263b2e;
+    color: #ffffff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.reservation-card button:hover,
+.reservation-card button:focus-visible {
+    background-color: #405b48;
+}
+
+.confirmation {
+    margin: 12px 0 0;
+    color: #263b2e;
+}
+
+.opening-hours {
+    margin-top: 20px;
+    padding: 16px 20px;
+    border-radius: 8px;
+    background-color: #e9e5da;
+    text-align: center;
+}
+
+.opening-hours span {
+    margin-left: 6px;
+    font-weight: 600;
+}
+
+footer {
+    padding: 20px 16px;
+    background-color: #1b2b21;
+    color: #ffffff;
+    text-align: center;
+}
+
+footer p {
+    margin: 4px 0;
+}
+
+@media (max-width: 560px) {
+    .top-bar {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+
+    .brand-logo {
+        width: 100px;
+        max-width: 40vw;
+    }
+
+    .brand-copy {
+        text-align: center;
+    }
+
+    .top-bar h1 {
+        font-size: 1.75rem;
+    }
+
+    main {
+        margin: 24px auto;
+    }
+
+    .reservation-card {
+        padding: 18px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .field-wide {
+        grid-column: auto;
+    }
+
+    .opening-hours span {
+        display: block;
+        margin: 4px 0 0;
+    }
 }

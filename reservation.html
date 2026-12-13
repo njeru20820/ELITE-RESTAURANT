@@ -10,7 +10,7 @@
 </head>
 <body>
     <header class="top-bar">
-        <img class="brand-logo" src="Logo.jpeg" alt="Elite Restaurant Logo">
+        <img class="brand-logo" src="restaurant%20images/Logo.jpeg" alt="Elite Restaurant Logo">
         <div class="brand-copy">
             <h1>Table Reservations</h1>
             <p class="tagline">Make Your Dining Experience Memorable.</p>
@@ -19,40 +19,55 @@
     <nav aria-label="Main Navigation">
     <a href="home.html" class="nav-button">Home</a>
     <a href="menu.html" class="nav-button">Menu</a>
-    <a href="reservation.html" class="nav-button">Reservation</a>
+    <a href="reservation.html" class="nav-button" aria-current="page">Reservation</a>
     <a href="contact.html" class="nav-button">Contact</a>
 </nav>
 <main>
-    <section id="reservation-intro">
+        <section id="reservation-intro" class="reservation-intro">
+        <p class="reservation-kicker">Come hungry, leave happy.</p>
         <h2>Book a Table</h2>
-        <p>Planning to dine with us?<br>Reserve your table with us in advance and let us make your visit memorable.</p>
+            <p>Planning to dine with us? Reserve your table in advance.</p>
     </section>
-    <section id="reservation-form">
-        <h2>Reservation Form</h2>
-        <form>
-                <h3>Personal Information</h3>
-                <label for="name">Full Name:</label>
-                <input type="text" id="name"name="name" required><br>
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email" autocomplete="email" required><br>
-                <label for="phone">Phone Number:</label>
-                <input type="tel" id="phone" name="phone" required><br>
-                
-        <h3>Reservation Details</h3>
-                <label for="date">Reservation Date:</label>
-                <input type="date" id="date" name="date" required><br>
-                <label for="time">Reservation Time:</label>
-                <input type="time" id="time" name="time" min="07:00" max="22:00" required><br>
-                <label for="guests">Number of Guests:</label>
-                <input type="number" id="guests" name="guests" min="1" max="10" required><br>
-                <label for="requests">Special Requests:</label>
-                <textarea id="requests" name="requests" rows="5" cols="30"></textarea><br>
-                <button type="submit">Book Now</button>
+        <section id="reservation-form" class="reservation-card">
+            <h2>Reservation details</h2>
+            <form id="reservationForm">
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="name">Full name</label>
+                        <input type="text" id="name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+                    <div class="field">
+                        <label for="phone">Phone number</label>
+                        <input type="tel" id="phone" name="phone" autocomplete="tel" minlength="10" maxlength="10" required>
+                    </div>
+                    <div class="field">
+                        <label for="guests">Number of guests</label>
+                        <input type="number" id="guests" name="guests" min="1" max="10" required>
+                    </div>
+                    <div class="field">
+                        <label for="date">Reservation date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="field">
+                        <label for="time">Reservation time</label>
+                        <input type="time" id="time" name="time" min="07:00" max="22:00" required>
+                    </div>
+                    <div class="field field-wide">
+                        <label for="requests">Special requests <span>(optional)</span></label>
+                        <textarea id="requests" name="requests" rows="3"></textarea>
+                    </div>
+                </div>
+                <button id="submitBtn" type="submit">Book a table</button>
+                <p id="confirmReservation" class="confirmation" role="status" aria-live="polite"></p>
         </form>
     </section>
-    <section id="opening-hours">
-        <h2>Opening hours</h2>
-        <p>Monday - Sunday <br> 7:00AM - 10:00PM</p>
+        <section id="opening-hours" class="opening-hours">
+            <h2>Opening hours</h2>
+            <p>Every day <span>7:00 AM – 10:00 PM</span></p>
     </section>
 </main>
 <footer>
@@ -61,5 +76,6 @@
     <p>&copy; 2026 Elite Restaurant.
        All Rights Reserved.</p>
 </footer>
+<script src="reservation.js"></script>
 </body>
 </html>
