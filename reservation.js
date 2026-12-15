@@ -26,6 +26,7 @@ submitBtn.onclick=function(event){
        date.value.trim()===""||
        time.value.trim()===""||
        guests.value.trim()===""){
+        confirmReservation.style.color="crimson"
         confirmReservation.textContent="Please fill in all the reservation fields"
        }
       
@@ -35,6 +36,7 @@ submitBtn.onclick=function(event){
        
     }   
     else{
+        confirmReservation.style.color="seagreen";
         confirmReservation.textContent=`Your reservation is confirmed  ${username}`;
     }
 }
